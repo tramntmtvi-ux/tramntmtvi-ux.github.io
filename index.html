@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Quỹ căn hộ chuyển nhượng và cho thuê Ecopark Hưng Yên do Minh Trâm trực tiếp xem và chụp ảnh. Ảnh thật, giá thật, cập nhật hằng ngày.">
+<meta property="og:title" content="Quỹ Căn Ecopark · Minh Trâm">
+<meta property="og:description" content="Căn hộ Ecopark mua và thuê: ảnh chụp tại căn, giá ghi rõ, cập nhật hằng ngày.">
+<style>body{margin:0}</style>
+<title>Quỹ Căn Ecopark Minh Trâm</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:ital,opsz,wght@0,7..72,600;1,7..72,500&display=swap">
+<style>
+/* Layout: forest-green masthead, then one long scroll: quỹ căn grid -> so sánh -> tài chính -> quy trình -> hỏi đáp -> đặt lịch */
+:root{
+  --bg:#f4f5f0; --surface:#ffffff; --ink:#18241f; --muted:#5e6c65; --line:#dde3da;
+  --forest:#16392f; --forest-ink:#eef3ee; --gold:#c08a2e; --gold-soft:#f6ecd8; --good:#1f7a55; --good-soft:#dff1e8;
+  --f-body:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-disp:"Literata",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1512; --surface:#17201c; --ink:#e5ebe6; --muted:#9aa9a1; --line:#283530;
+  --forest:#0b211b; --forest-ink:#e5ede7; --gold:#e2b25e; --gold-soft:#3a2d16; --good:#6fd0a2; --good-soft:#163527; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1512; --surface:#17201c; --ink:#e5ebe6; --muted:#9aa9a1; --line:#283530;
+  --forest:#0b211b; --forest-ink:#e5ede7; --gold:#e2b25e; --gold-soft:#3a2d16; --good:#6fd0a2; --good-soft:#163527; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--forest)}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+img{display:block}
+
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:8;background:var(--forest);color:var(--forest-ink)}
+.nav .wrap{display:flex;align-items:center;gap:18px;padding-block:10px}
+.logo{font-weight:800;letter-spacing:.02em;line-height:1.15}
+.logo small{display:block;font-weight:500;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.nav nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+.nav nav a{color:var(--forest-ink);text-decoration:none;font-size:14px;font-weight:600;padding:6px 10px;border-radius:6px;white-space:nowrap;opacity:.85}
+.nav nav a:hover{opacity:1;background:color-mix(in srgb,var(--forest-ink) 12%,transparent)}
+.nav .cta{background:var(--gold);color:var(--forest);border-radius:999px;padding:7px 14px;font-weight:700;text-decoration:none;white-space:nowrap;font-size:14px}
+@media (max-width:760px){.nav nav{display:none}}
+
+.hero{background:var(--forest);color:var(--forest-ink);padding-block:28px 34px}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{font-family:var(--f-disp);font-weight:600;font-size:clamp(30px,5vw,50px);line-height:1.08;margin:8px 0 10px;text-wrap:balance;max-width:20ch}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--gold)}
+.hero p{max-width:60ch;opacity:.85;margin:0}
+.hero .promise{margin-top:12px;opacity:1;color:var(--gold);font-size:16px;display:flex;gap:12px;flex-wrap:wrap}
+.quick{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:-6px 0 18px}
+.quick>span{font-size:13px;color:var(--muted);font-weight:600;margin-right:2px}
+.chip.q[aria-pressed="true"]{border-color:var(--gold);background:var(--gold-soft);color:var(--ink)}
+.need{background:var(--gold-soft);border-radius:10px;padding:9px 12px;display:grid;gap:2px;font-size:13.5px}
+.need b{font-size:17px;color:var(--ink)}
+.need span{color:var(--muted)}
+.sim{font-size:13px;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.sim a{color:var(--good);font-weight:600;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 9px;background:var(--bg)}
+.days{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+.days button{flex:none;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:6px 10px;display:grid;justify-items:center;min-width:52px;line-height:1.2}
+.days button small{font-size:11px;color:var(--muted)}
+.days button b{font-size:17px}
+.days button[aria-pressed="true"]{background:var(--forest);border-color:var(--forest);color:var(--forest-ink)}
+.days button[aria-pressed="true"] small{color:var(--forest-ink)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;margin-top:24px;background:color-mix(in srgb,var(--forest-ink) 18%,transparent);border-radius:12px;overflow:hidden}
+.kpi{background:var(--forest);padding:14px 16px}
+.kpi b{display:block;font-size:24px;font-variant-numeric:tabular-nums;line-height:1.2}
+.kpi span{font-size:13px;opacity:.75}
+
+section.blk{padding-block:40px 8px}
+.blk h2{font-family:var(--f-disp);font-weight:600;font-size:clamp(24px,3.4vw,32px);margin:4px 0 6px;text-wrap:balance}
+.blk .lead{color:var(--muted);margin:0 0 18px;max-width:62ch}
+
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.seg{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;padding:7px 16px;border-radius:999px;font-weight:600;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--forest);color:var(--forest-ink)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:500}
+.chip[aria-pressed="true"]{border-color:var(--forest);background:var(--forest);color:var(--forest-ink)}
+.sel{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 12px}
+.found{margin-left:auto;color:var(--muted);font-size:13.5px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+@media (max-width:400px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.ph{position:relative;aspect-ratio:4/3;max-width:100%;background:var(--gold-soft);border:0;padding:0;width:100%;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .none{position:absolute;inset:0;display:grid;place-items:center;color:var(--gold);font-weight:600}
+.ph .tags{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap}
+.tag{background:var(--surface);color:var(--ink);font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 8px;border-radius:6px}
+.tag.g{background:var(--gold);color:var(--forest)}
+.ph .cnt{position:absolute;right:10px;bottom:10px;background:color-mix(in srgb,#000 55%,transparent);color:#fff;font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:999px}
+.thumbs{display:flex;gap:4px;padding:4px 4px 0;overflow-x:auto}
+.thumbs button{border:0;padding:0;flex:none;border-radius:6px;overflow:hidden;background:var(--line)}
+.thumbs img{width:64px;height:48px;object-fit:cover}
+.cb{padding:14px 16px 16px;display:grid;gap:10px;flex:1}
+.code{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.cname{font-weight:700;font-size:18px;line-height:1.25}
+.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{font-size:24px;color:var(--gold);font-variant-numeric:tabular-nums}
+.price span{color:var(--muted);font-size:13.5px}
+.spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border-radius:10px;overflow:hidden}
+.spec div{background:var(--bg);padding:7px 9px;min-width:0}
+.spec dt{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.spec dd{margin:0;font-weight:600;font-size:13.5px;overflow-wrap:anywhere}
+.hl{margin:0;padding-left:18px;color:var(--ink);font-size:14px;display:grid;gap:2px}
+.acts{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;gap:6px}
+.btn:hover{border-color:var(--forest)}
+.btn.p{background:var(--forest);border-color:var(--forest);color:var(--forest-ink)}
+.btn[aria-pressed="true"]{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.empty{padding:40px 18px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:14px}
+
+.tablebox{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+table.cmp{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
+.cmp th,.cmp td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-variant-numeric:tabular-nums}
+.cmp thead th{background:var(--forest);color:var(--forest-ink);font-size:13px;letter-spacing:.04em}
+.cmp tbody th{color:var(--muted);font-weight:500;white-space:nowrap}
+.cmp td.best{background:var(--good-soft);color:var(--good);font-weight:700}
+.cmpbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9;background:var(--forest);color:var(--forest-ink);border-radius:999px;padding:8px 8px 8px 16px;display:flex;gap:10px;align-items:center;box-shadow:0 8px 24px color-mix(in srgb,#000 25%,transparent);max-width:calc(100% - 32px)}
+.cmpbar a{background:var(--gold);color:var(--forest);border-radius:999px;padding:6px 14px;font-weight:700;text-decoration:none;white-space:nowrap}
+.cmpbar button{border:0;background:none;color:var(--forest-ink);opacity:.8;font-size:13px}
+
+.fin{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+@media (max-width:760px){.fin{grid-template-columns:1fr}}
+.fin label{display:grid;gap:4px;font-size:13.5px;color:var(--muted);font-weight:500;margin-bottom:14px}
+.fin label output{color:var(--ink);font-weight:700}
+.fin input[type=range]{width:100%;accent-color:var(--forest)}
+.fin select{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:8px 10px;width:100%;min-width:0}
+.res{background:var(--bg);border-radius:12px;padding:16px;display:grid;gap:12px;align-content:start}
+.res div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px;font-variant-numeric:tabular-nums}
+.res div:last-of-type{border:0}
+.res b{font-size:18px}
+.res .big b{font-size:26px;color:var(--gold)}
+.note{color:var(--muted);font-size:13px;margin:0}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;counter-reset:s}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;counter-increment:s}
+.step::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:999px;background:var(--gold-soft);color:var(--gold);font-weight:800;margin-bottom:8px}
+.step h3{margin:0 0 4px;font-size:16px}
+.step p{margin:0;color:var(--muted);font-size:14px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:18px}
+.why div{border-top:2px solid var(--gold);padding-top:10px}
+.why b{display:block}
+.why span{color:var(--muted);font-size:14px}
+
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:8px}
+summary{cursor:pointer;font-weight:600;padding:14px 0;list-style-position:outside}
+details p{margin:0 0 14px;color:var(--muted)}
+
+.contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px}
+@media (max-width:760px){.contact{grid-template-columns:1fr}}
+.agent{background:var(--forest);color:var(--forest-ink);border-radius:14px;padding:22px;display:grid;gap:12px;align-content:start}
+.agent h3{font-family:var(--f-disp);font-weight:600;font-size:24px;margin:0}
+.agent p{margin:0;opacity:.85}
+.phone{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.phone code{font-family:var(--f-body);font-weight:800;font-size:22px;letter-spacing:.03em;user-select:all}
+.agent .btn{background:transparent;color:var(--forest-ink);border-color:color-mix(in srgb,var(--forest-ink) 35%,transparent)}
+.agent .btn.p{background:var(--gold);border-color:var(--gold);color:var(--forest)}
+form.book{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:480px){form.book{grid-template-columns:1fr}}
+form.book label{display:grid;gap:4px;font-size:13.5px;color:var(--muted);font-weight:500}
+form.book .w{grid-column:1/-1}
+form.book input,form.book select,form.book textarea{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:9px 10px;width:100%;min-width:0;color:var(--ink)}
+form.book textarea{min-height:70px;resize:vertical}
+.msg{grid-column:1/-1;background:var(--gold-soft);border-radius:10px;padding:12px 14px;display:grid;gap:10px}
+.msg pre{margin:0;white-space:pre-wrap;font-family:var(--f-body);font-size:14px;user-select:all}
+footer{padding-block:40px 90px;color:var(--muted);font-size:13px}
+
+.lb{position:fixed;inset:0;z-index:20;background:#000e;display:flex;align-items:center;justify-content:center;padding:calc(48px + env(safe-area-inset-top,0px)) 8px calc(48px + env(safe-area-inset-bottom,0px))}
+.lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:6px}
+.lb button{position:absolute;border:0;background:#ffffff22;color:#fff;width:44px;height:44px;border-radius:999px;font-size:20px}
+.lb .x{top:calc(10px + env(safe-area-inset-top,0px));right:max(10px,env(safe-area-inset-right,0px))}
+.lb .pv{left:max(10px,env(safe-area-inset-left,0px));top:50%}
+.lb .nx{right:max(10px,env(safe-area-inset-right,0px));top:50%}
+.lb .cap{position:absolute;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;color:#fff;font-size:14px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;z-index:30;font-weight:600}
+</style>
+
+<header class="nav"><div class="wrap"><div class="logo">Minh Trâm<small>Quỹ căn Ecopark</small></div>
+<nav aria-label="Mục lục"><a href="#quy-can">Quỹ căn</a><a href="#so-sanh">So sánh</a><a href="#tai-chinh">Tài chính</a><a href="#quy-trinh">Quy trình</a><a href="#hoi-dap">Hỏi đáp</a></nav>
+<a class="cta" href="#dat-lich">Đặt lịch xem nhà</a></div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="eyebrow" id="heroEyebrow">Ecopark Hưng Yên · quỹ căn chuyển nhượng & cho thuê</div>
+  <h1>Một ngôi nhà ở Ecopark <em>đã sẵn sàng</em> cho anh chị dọn vào</h1>
+  <p>Em là Minh Trâm. Những căn dưới đây em đã đến tận nơi, chụp ảnh tại căn và hỏi rõ giá với chủ nhà. Anh chị cứ kể em nghe mình cần gì, em đi cùng từ buổi xem nhà đầu tiên tới ngày nhận chìa khoá.</p>
+  <p class="promise"><b>Ảnh thật.</b> <b>Giá thật.</b> <b>Một người đồng hành.</b></p>
+  <div class="kpis" id="kpis"><div class="kpi"><b>…</b><span>Đang tải quỹ căn</span></div></div>
+</div></section>
+
+<main>
+<section class="blk" id="quy-can"><div class="wrap">
+  <div class="eyebrow">Quỹ căn</div><h2>Chọn căn theo nhu cầu</h2>
+  <p class="lead">Bấm vào ảnh để xem toàn bộ ảnh của căn. Tích “So sánh” ở tối đa 4 căn để đặt cạnh nhau.</p>
+  <div class="filters" id="filters"></div>
+  <div class="quick" id="quick" role="group" aria-label="Tìm nhanh"></div>
+  <div class="grid" id="grid"><div class="empty">Đang tải danh sách căn…</div></div>
+</div></section>
+
+<section class="blk" id="so-sanh"><div class="wrap">
+  <div class="eyebrow">So sánh nhanh</div><h2>Đặt các căn cạnh nhau</h2>
+  <p class="lead">Ô xanh là căn có lợi thế ở tiêu chí đó. Trên điện thoại, vuốt ngang để xem hết bảng.</p>
+  <div id="cmp"></div>
+</div></section>
+
+<section class="blk" id="tai-chinh"><div class="wrap">
+  <div class="eyebrow">Tài chính</div><h2 id="finTitle">Ước tính khoản vay & trả góp</h2>
+  <p class="lead" id="finLead">Kéo thanh trượt để xem vốn cần chuẩn bị. Con số chỉ để tham khảo; lãi suất thực tế tuỳ ngân hàng và hồ sơ.</p>
+  <div id="fin"></div>
+</div></section>
+
+<section class="blk" id="quy-trinh"><div class="wrap">
+  <div class="eyebrow">Quy trình</div><h2 id="stepTitle">Từ xem nhà đến nhận sổ</h2>
+  <p class="lead">Minh Trâm đi cùng anh chị từng bước và kiểm tra pháp lý trước khi đặt cọc.</p>
+  <div class="steps" id="steps"></div>
+  <div class="why">
+    <div><b>Căn đã ở được</b><span>Căn chuyển nhượng đã bàn giao, không chờ xây hay đóng tiền theo tiến độ.</span></div>
+    <div><b>Pháp lý kiểm tra trước</b><span>Đối chiếu sổ và tình trạng căn trước khi khách đặt cọc.</span></div>
+    <div><b>Giá minh bạch</b><span>Ghi rõ giá bao phí hay thu về cho từng căn.</span></div>
+    <div><b>Ảnh tại căn</b><span>Ảnh chụp thực tế, không dùng ảnh phối cảnh.</span></div>
+  </div>
+</div></section>
+
+<section class="blk" id="hoi-dap"><div class="wrap">
+  <div class="eyebrow">Hỏi đáp</div><h2>Câu hỏi thường gặp</h2>
+  <details><summary>Giá bao phí và thu về khác nhau thế nào?</summary><p>Giá bao phí đã gồm thuế, phí sang tên theo thoả thuận với chủ nhà. Giá thu về là số tiền chủ nhà nhận, các khoản thuế phí tính riêng. Mỗi căn đều ghi rõ.</p></details>
+  <details><summary>Có hỗ trợ vay ngân hàng không?</summary><p>Có. Căn đã có sổ có thể dùng làm tài sản bảo đảm. Minh Trâm kết nối ngân hàng để báo tỷ lệ vay và lãi suất cụ thể theo hồ sơ.</p></details>
+  <details><summary>Đặt cọc bao nhiêu, có rủi ro gì?</summary><p>Mức cọc do hai bên thoả thuận. Trước khi cọc, Minh Trâm đối chiếu sổ bản gốc, tình trạng thế chấp và thông tin chủ sở hữu.</p></details>
+  <details><summary>Nội thất trong ảnh có để lại không?</summary><p>Mỗi căn ghi tình trạng nội thất. Danh sách đồ để lại được ghi vào hợp đồng.</p></details>
+  <details><summary>Thuê căn thì cần chuẩn bị bao nhiêu tiền?</summary><p>Mỗi căn thuê ghi số tháng thanh toán mỗi kỳ và số tháng cọc. Khi ký hợp đồng, anh chị chuẩn bị tiền kỳ đầu cộng tiền cọc; phần Tài chính ở trên tính sẵn con số này.</p></details>
+  <details><summary>Xem nhà buổi tối hoặc cuối tuần được không?</summary><p>Được. Quỹ căn hỗ trợ xem 24/7, chỉ cần đặt lịch trước để chủ nhà mở cửa.</p></details>
+</div></section>
+
+<section class="blk" id="dat-lich"><div class="wrap contact">
+  <div class="agent">
+    <div class="eyebrow">Tư vấn trực tiếp</div>
+    <h3>Minh Trâm</h3>
+    <p>Chuyên viên phụ trách từ lúc xem nhà, kiểm tra pháp lý đến khi nhận nhà. Điền form bên cạnh để tạo lời nhắn đặt lịch, rồi gửi qua Zalo.</p>
+    <div class="phone"><code id="zaloNum">0978 694 074</code><button class="btn" data-copy="0978694074">Sao chép số</button></div>
+    <a class="btn p" href="https://zalo.me/0978694074" target="_blank" rel="noopener">Nhắn Zalo cho Minh Trâm</a>
+  </div>
+  <form class="book" id="book">
+    <div class="w"><div class="eyebrow">Đặt lịch xem nhà</div><h2 style="margin:4px 0 0">Chọn căn và thời gian phù hợp</h2></div>
+    <label>Họ tên<input id="bName" name="name" autocomplete="name" required></label>
+    <label>Số điện thoại<input id="bPhone" name="phone" inputmode="tel" autocomplete="tel" required></label>
+    <label class="w">Căn quan tâm<select id="bUnit" name="unit"><option value="">Chưa chọn, cần tư vấn</option></select></label>
+    <div class="w"><span style="font-size:13.5px;color:var(--muted);font-weight:500">Chọn ngày xem nhà</span><div class="days" id="days" role="group" aria-label="Ngày xem nhà"></div><input id="bDate" type="hidden"></div>
+    <label>Khung giờ<select id="bSlot" name="slot"><option>Sáng (8h–11h)</option><option>Chiều (14h–17h)</option><option>Tối (18h–20h)</option></select></label>
+    <label class="w">Ghi chú<textarea id="bNote" name="note" placeholder="Ví dụ: gia đình 4 người, cần chỗ đỗ ô tô"></textarea></label>
+    <div class="w"><button class="btn p">Tạo lời nhắn đặt lịch</button></div>
+    <div class="msg" id="msg" hidden><pre id="msgText"></pre><div class="acts"><button type="button" class="btn p" id="copyMsg">Sao chép lời nhắn</button><a class="btn" href="https://zalo.me/0978694074" target="_blank" rel="noopener">Mở Zalo và dán</a></div><p class="note">Trang không tự gửi đi. Anh chị dán lời nhắn vào Zalo cho Minh Trâm để giữ lịch.</p></div>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap" id="foot">Minh Trâm · Quỹ căn chuyển nhượng & cho thuê Ecopark. Giá và tình trạng có thể thay đổi theo thoả thuận với chủ nhà.</div></footer>
+<div id="cmpbar"></div>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Ảnh căn hộ"><img id="lbImg" alt=""><button class="x" aria-label="Đóng">✕</button><button class="pv" aria-label="Ảnh trước">‹</button><button class="nx" aria-label="Ảnh sau">›</button><div class="cap" id="lbCap"></div></div>
+
+<script>
+(function(){
+var U=[],S={loai:'ban',pk:'',pn:'',sort:'goi-y',cmp:[],q:'',full:false},LB={u:null,i:0};
+var QB={ban:[['duoi3','Dưới 3 tỷ',0,3],['3-5','3 – 5 tỷ',3,5],['5-8','5 – 8 tỷ',5,8],['tren8','Trên 8 tỷ',8,1e9]],thue:[['duoi10','Dưới 10 triệu',0,10],['10-20','10 – 20 triệu',10,20],['tren20','Trên 20 triệu',20,1e9]]};
+function inQ(u){if(!S.q)return true;var r=(QB[S.loai]||[]).find(function(x){return x[0]===S.q});return !r||(u.gia>=r[2]&&u.gia<r[3])}
+function isFull(u){return /full|đầy đủ|đủ đồ/i.test(u.noiThat||'')}
+function needTr(u){if(u.loai!=='thue'||!u.gia)return 0;var tt=+u.thanhToan||0,cc=+u.coc||0;return tt||cc?u.gia*((tt||1)+cc):0}
+function similar(u){var p=pnOf(u.loaiCan);return U.filter(function(x){return x.k!==u.k&&x.loai===u.loai&&x.pk===u.pk&&pnOf(x.loaiCan)===p}).sort(function(a,b){return Math.abs(a.gia-u.gia)-Math.abs(b.gia-u.gia)}).slice(0,3)}
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function num(v,d){return (+v).toLocaleString('vi-VN',{maximumFractionDigits:d==null?2:d})}
+function pnOf(t){var m=String(t||'').match(/(\d+)\s*PN/i);return m?m[1]:/studio/i.test(t||'')?'studio':''}
+function priceTxt(u){return !u.gia?'Liên hệ':u.loai==='thue'?num(u.gia,1)+' triệu/tháng':num(u.gia,3)+' tỷ'}
+function unitP(u){return u.loai==='ban'&&u.tt&&u.gia?u.gia*1000/u.tt:0}
+function name(u){return u.pk+' '+u.ma}
+function money(tr){return tr>=1000?num(tr/1000,2)+' tỷ':num(tr,0)+' triệu'}
+function toast(t){var el=document.createElement('div');el.className='toast';el.textContent=t;document.body.appendChild(el);setTimeout(function(){el.remove()},2400)}
+function copy(t){try{navigator.clipboard.writeText(t).then(function(){toast('Đã sao chép')},function(){toast('Bôi đen để sao chép')})}catch(e){toast('Bôi đen để sao chép')}}
+function rank(m){return {'thấp':1,'trung':2,'cao':3}[m]||0}
+function isNew(u){var p=String(u.ngay||'').split('/');if(p.length<3)return false;var d=new Date(+p[2],+p[1]-1,+p[0]);return (Date.now()-d)/864e5<=7}
+
+function list(){
+  var v=U.filter(function(u){return u.loai===S.loai&&(!S.pk||u.pk===S.pk)&&(!S.pn||(S.pn==='3'?(+pnOf(u.loaiCan)>=3):pnOf(u.loaiCan)===S.pn))&&inQ(u)&&(!S.full||isFull(u))});
+  var by={
+    'goi-y':function(a,b){return (b.anh.length?1:0)-(a.anh.length?1:0)},
+    're':function(a,b){return a.gia-b.gia},
+    'don-gia':function(a,b){return (unitP(a)||1e9)-(unitP(b)||1e9)},
+    'rong':function(a,b){return b.tt-a.tt},
+    'cao':function(a,b){return rank(b.muc)-rank(a.muc)}
+  }[S.sort];
+  return v.slice().sort(by);
+}
+function renderFilters(){
+  var zones=[];U.filter(function(u){return u.loai===S.loai}).forEach(function(u){if(zones.indexOf(u.pk)<0)zones.push(u.pk)});
+  var nb=U.filter(function(u){return u.loai==='ban'}).length,nt=U.length-nb;
+  $('filters').innerHTML='<div class="seg" role="group" aria-label="Mua hoặc thuê"><button data-loai="ban" aria-pressed="'+(S.loai==='ban')+'">Mua · '+nb+'</button><button data-loai="thue" aria-pressed="'+(S.loai==='thue')+'">Thuê · '+nt+'</button></div>'+
+    '<div class="chips" role="group" aria-label="Phân khu"><button class="chip" data-pk="" aria-pressed="'+(!S.pk)+'">Mọi phân khu</button>'+zones.map(function(z){return '<button class="chip" data-pk="'+esc(z)+'" aria-pressed="'+(S.pk===z)+'">'+esc(z)+'</button>'}).join('')+'</div>'+
+    '<select class="sel" id="fPn" aria-label="Số phòng ngủ">'+[['','Mọi loại căn'],['studio','Studio'],['1','1 phòng ngủ'],['2','2 phòng ngủ'],['3','3 phòng ngủ trở lên']].map(function(o){return '<option value="'+o[0]+'"'+(S.pn===o[0]?' selected':'')+'>'+o[1]+'</option>'}).join('')+'</select>'+
+    '<select class="sel" id="fSort" aria-label="Sắp xếp">'+[['goi-y','Gợi ý'],['re','Giá thấp → cao'],['don-gia','Đơn giá thấp → cao'],['rong','Diện tích lớn → nhỏ'],['cao','Tầng cao → thấp']].filter(function(o){return S.loai==='ban'||o[0]!=='don-gia'}).map(function(o){return '<option value="'+o[0]+'"'+(S.sort===o[0]?' selected':'')+'>'+o[1]+'</option>'}).join('')+'</select>'+
+    '<span class="found" id="found"></span>';
+  $('quick').innerHTML='<span>Tìm nhanh:</span>'+(QB[S.loai]||[]).map(function(x){return '<button class="chip q" data-q="'+x[0]+'" aria-pressed="'+(S.q===x[0])+'">'+x[1]+'</button>'}).join('')+
+    '<button class="chip q" data-full="1" aria-pressed="'+S.full+'">Đầy đủ nội thất</button>'+
+    '<button class="chip q" data-qpn="1" aria-pressed="'+(S.pn==='1')+'">1 phòng ngủ</button>'+
+    '<button class="chip q" data-qpn="2" aria-pressed="'+(S.pn==='2')+'">2 phòng ngủ</button>';
+}
+function card(u,v){
+  var minP=Math.min.apply(null,v.map(function(x){return x.gia||1e9})),maxT=Math.max.apply(null,v.map(function(x){return x.tt}));
+  var tags='<span class="tag">'+esc(u.pk)+'</span>';
+  if(v.length>2&&u.gia===minP)tags+='<span class="tag g">Giá tốt nhất</span>';else if(v.length>2&&u.tt===maxT)tags+='<span class="tag g">Rộng nhất</span>';
+  if(isNew(u))tags+='<span class="tag g">Mới</span>';
+  var ph=u.anh.length?'<button class="ph" data-lb="'+esc(u.k)+'" data-i="0" aria-label="Xem '+u.anh.length+' ảnh căn '+esc(u.ma)+'"><img src="img/'+esc(u.anh[0])+'.jpg" alt="Căn '+esc(name(u))+'" loading="lazy"><span class="tags">'+tags+'</span><span class="cnt">'+u.anh.length+' ảnh</span></button>':
+    '<div class="ph"><span class="none">Ảnh căn đang cập nhật</span><span class="tags">'+tags+'</span></div>';
+  var th=u.anh.length>1?'<div class="thumbs">'+u.anh.slice(1,7).map(function(id,i){return '<button data-lb="'+esc(u.k)+'" data-i="'+(i+1)+'" aria-label="Ảnh '+(i+2)+'"><img src="img/'+esc(id)+'.jpg" alt="" loading="lazy"></button>'}).join('')+'</div>':'';
+  var sub=u.loai==='ban'?[u.phi,unitP(u)?'khoảng '+num(unitP(u),1)+' tr/m²':''].filter(Boolean).join(' · '):[u.thanhToan?'thanh toán '+u.thanhToan+' tháng/kỳ':'',u.coc?'cọc '+u.coc+' tháng':''].filter(Boolean).join(' · ');
+  var hl=[];
+  if(u.view)hl.push('View '+u.view+(u.huong?', ban công hướng '+u.huong:''));
+  if(u.loai==='ban'&&u.phapLy)hl.push('Pháp lý: '+u.phapLy);
+  if(u.loai==='thue'&&u.nhanNha)hl.push('Nhận nhà: '+u.nhanNha.toLowerCase());
+  if(u.tienIch)hl.push(u.tienIch);
+  var on=S.cmp.indexOf(u.k)>=0;
+  var nd=needTr(u),need=nd?'<div class="need"><span>Cần chuẩn bị khi vào ở</span><b>'+money(nd)+'</b><span>'+(+u.thanhToan||1)+' tháng tiền thuê kỳ đầu + '+(+u.coc||0)+' tháng cọc · em xác nhận lại trước khi ký</span></div>':'';
+  var sm=similar(u),simH=sm.length?'<div class="sim">Căn tương tự:'+sm.map(function(x){return '<a href="#can-'+esc(x.k)+'">'+esc(x.toa+(x.muc?' tầng '+x.muc:'')+' · '+(x.tt?num(x.tt,0)+' m² · ':'')+priceTxt(x))+'</a>'}).join('')+'</div>':'';
+  return '<article class="card" id="can-'+esc(u.k)+'">'+ph+th+'<div class="cb"><div class="code">Mã căn '+esc(u.ma)+' · tòa '+esc(u.toa)+(u.muc?' · tầng '+esc(u.muc):'')+'</div>'+
+    '<div class="cname">'+esc(u.loaiCan)+' · '+num(u.tt)+' m²</div>'+
+    '<div class="price"><b>'+priceTxt(u)+'</b><span>'+esc(sub)+'</span></div>'+
+    '<dl class="spec"><div><dt>Thông thủy</dt><dd>'+num(u.tt)+' m²</dd></div><div><dt>Tim tường</dt><dd>'+(u.tw?num(u.tw)+' m²':'—')+'</dd></div><div><dt>Hướng BC</dt><dd>'+esc(u.huong||'—')+'</dd></div><div><dt>View</dt><dd>'+esc(u.view||'—')+'</dd></div><div><dt>Nội thất</dt><dd>'+esc(u.noiThat||'—')+'</dd></div><div><dt>'+(u.loai==='ban'?'Pháp lý':'Cọc')+'</dt><dd>'+esc(u.loai==='ban'?(u.phapLy||'—'):(u.coc?u.coc+' tháng':'—'))+'</dd></div></dl>'+
+    (hl.length?'<ul class="hl">'+hl.map(function(h){return '<li>'+esc(h)+'</li>'}).join('')+'</ul>':'')+need+simH+
+    '<div class="acts"><button class="btn p" data-book="'+esc(u.k)+'">Đặt lịch xem căn này</button><button class="btn" data-cmp="'+esc(u.k)+'" aria-pressed="'+on+'">'+(on?'✓ Đang so sánh':'So sánh')+'</button></div></div></article>';
+}
+function renderGrid(){
+  var v=list();
+  $('found').textContent=v.length+' căn';
+  $('grid').innerHTML=v.length?v.map(function(u){return card(u,v)}).join(''):'<div class="empty">Chưa có căn khớp bộ lọc. Anh chị nhắn Minh Trâm để được báo khi có căn phù hợp.</div>';
+}
+function renderCmp(){
+  var us=S.cmp.map(function(k){return U.find(function(u){return u.k===k})}).filter(Boolean);
+  if(!us.length){$('cmp').innerHTML='<div class="empty">Bấm “So sánh” ở 2–4 căn trong quỹ căn để đặt chúng cạnh nhau tại đây.</div>'}
+  else{
+    function best(f,dir){var vals=us.map(f).filter(function(x){return x});if(us.length<2||!vals.length)return null;return dir<0?Math.min.apply(null,vals):Math.max.apply(null,vals)}
+    var rows=[['Phân khu',function(u){return u.pk}],['Loại',function(u){return u.loai==='ban'?'Bán':'Cho thuê'}],['Tòa · tầng',function(u){return u.toa+' · tầng '+u.muc}],['Loại căn',function(u){return u.loaiCan}],
+      ['DT thông thủy',function(u){return num(u.tt)+' m²'},function(u){return u.tt},1],['DT tim tường',function(u){return u.tw?num(u.tw)+' m²':'—'}],['Hướng ban công',function(u){return u.huong}],['View',function(u){return u.view}],['Nội thất',function(u){return u.noiThat}],
+      ['Pháp lý / cọc',function(u){return u.loai==='ban'?u.phapLy:(u.coc?'Cọc '+u.coc+' tháng':'')}],['Giá',function(u){return priceTxt(u)+(u.phi?' ('+u.phi+')':'')},function(u){return u.gia},-1],['Đơn giá',function(u){return unitP(u)?'~'+num(unitP(u),1)+' tr/m²':'—'},function(u){return unitP(u)},-1]];
+    var mixed=us.some(function(u){return u.loai!==us[0].loai});
+    $('cmp').innerHTML='<div class="tablebox"><table class="cmp"><thead><tr><th scope="col">Tiêu chí</th>'+us.map(function(u){return '<th scope="col">'+esc(u.ma)+'</th>'}).join('')+'</tr></thead><tbody>'+
+      rows.map(function(r){var b=r[2]&&!mixed?best(r[2],r[3]):null;return '<tr><th scope="row">'+r[0]+'</th>'+us.map(function(u){var cls=b!=null&&r[2](u)===b?' class="best"':'';return '<td'+cls+'>'+esc(r[1](u)||'—')+'</td>'}).join('')+'</tr>'}).join('')+
+      '<tr><th scope="row"></th>'+us.map(function(u){return '<td><button class="btn" data-cmp="'+esc(u.k)+'" aria-pressed="true">Bỏ khỏi bảng</button></td>'}).join('')+'</tr></tbody></table></div>';
+  }
+  $('cmpbar').innerHTML=us.length?'<div class="cmpbar"><span>'+us.length+'/4 căn</span><a href="#so-sanh">Xem so sánh</a><button data-clear="1">Bỏ chọn</button></div>':'';
+}
+var F={u:'',ty:50,nam:20,ls:8.5};
+function renderFin(){
+  if(S.loai==='thue'){
+    $('finTitle').textContent='Chi phí khi ký hợp đồng thuê';
+    $('finLead').textContent='Tiền cần chuẩn bị = tiền thuê kỳ đầu (số tháng thanh toán) + tiền cọc. Phí dịch vụ, điện nước tính theo thực tế.';
+    var ts=U.filter(function(u){return u.loai==='thue'});
+    var u=ts.find(function(x){return x.k===F.u})||ts[0];if(!u){$('fin').innerHTML='';return}
+    var tt=+u.thanhToan||1,cc=+u.coc||0;
+    $('fin').innerHTML='<div class="fin"><div><label>Chọn căn<select id="finU">'+ts.map(function(x){return '<option value="'+esc(x.k)+'"'+(x.k===u.k?' selected':'')+'>'+esc(x.ma+' – '+x.loaiCan+' – '+priceTxt(x))+'</option>'}).join('')+'</select></label><p class="note">Số tháng thanh toán và cọc lấy theo từng căn, có thể thương lượng với chủ nhà.</p></div>'+
+      '<div class="res"><div><span>Tiền thuê mỗi tháng</span><b>'+money(u.gia)+'</b></div><div><span>Thanh toán kỳ đầu ('+tt+' tháng)</span><b>'+money(u.gia*tt)+'</b></div><div><span>Tiền cọc ('+cc+' tháng)</span><b>'+money(u.gia*cc)+'</b></div><div class="big"><span>Cần chuẩn bị khi ký</span><b>'+money(u.gia*(tt+cc))+'</b></div></div></div>';
+    return;
+  }
+  $('finTitle').textContent='Ước tính khoản vay & trả góp';
+  $('finLead').textContent='Kéo thanh trượt để xem vốn cần chuẩn bị. Con số chỉ để tham khảo; lãi suất thực tế tuỳ ngân hàng và hồ sơ.';
+  var bs=U.filter(function(u){return u.loai==='ban'});
+  var u=bs.find(function(x){return x.k===F.u})||bs[0];if(!u){$('fin').innerHTML='';return}
+  var price=u.gia*1000,loan=price*F.ty/100,n=F.nam*12,first=loan/n+loan*F.ls/100/12;
+  $('fin').innerHTML='<div class="fin"><div><label>Chọn căn<select id="finU">'+bs.map(function(x){return '<option value="'+esc(x.k)+'"'+(x.k===u.k?' selected':'')+'>'+esc(x.ma+' – '+x.pk+' – '+priceTxt(x))+'</option>'}).join('')+'</select></label>'+
+    '<label>Tỷ lệ vay <output>'+F.ty+'%</output><input type="range" id="finTy" min="0" max="70" step="5" value="'+F.ty+'"></label>'+
+    '<label>Thời hạn vay <output>'+F.nam+' năm</output><input type="range" id="finNam" min="5" max="30" step="1" value="'+F.nam+'"></label>'+
+    '<label>Lãi suất <output>'+num(F.ls,1)+'%/năm</output><input type="range" id="finLs" min="5" max="14" step="0.1" value="'+F.ls+'"></label></div>'+
+    '<div class="res"><div><span>Giá căn</span><b>'+priceTxt(u)+'</b></div><div><span>Vốn tự có cần chuẩn bị</span><b>'+money(price-loan)+'</b></div><div><span>Số tiền vay</span><b>'+money(loan)+'</b></div><div class="big"><span>Trả góp tháng đầu</span><b>'+(loan?money(first)+'/tháng':'0')+'</b></div><p class="note">Gốc chia đều theo tháng, lãi tính trên dư nợ giảm dần nên các tháng sau trả ít dần. Nhắn Minh Trâm để được báo lãi suất ưu đãi đang áp dụng.</p></div></div>';
+}
+function renderSteps(){
+  var ban=[['Xem nhà thực tế','Đặt lịch, đi xem căn, kiểm tra hiện trạng và nội thất bàn giao.'],['Thoả thuận & đặt cọc','Chốt giá, ký hợp đồng đặt cọc, đối chiếu sổ bản gốc.'],['Công chứng mua bán','Ký hợp đồng chuyển nhượng tại văn phòng công chứng.'],['Sang tên & nhận nhà','Hoàn tất đăng ký biến động, nhận chìa khoá và sổ mới.']];
+  var thue=[['Xem nhà thực tế','Đặt lịch xem căn, kiểm tra nội thất và thiết bị đi kèm.'],['Thoả thuận điều khoản','Chốt giá thuê, kỳ thanh toán, thời hạn hợp đồng và đồ dùng bàn giao.'],['Ký hợp đồng & đặt cọc','Ký hợp đồng thuê, thanh toán kỳ đầu và tiền cọc.'],['Nhận nhà','Kiểm kê đồ dùng theo biên bản, nhận chìa khoá và vào ở.']];
+  $('stepTitle').textContent=S.loai==='ban'?'Từ xem nhà đến nhận sổ':'Từ xem nhà đến dọn vào ở';
+  $('steps').innerHTML=(S.loai==='ban'?ban:thue).map(function(s){return '<div class="step"><h3>'+s[0]+'</h3><p>'+s[1]+'</p></div>'}).join('');
+}
+function renderKpis(){
+  var v=U.filter(function(u){return u.loai===S.loai});
+  var ps=v.map(function(u){return u.gia}).filter(Boolean),ts=v.map(function(u){return u.tt}).filter(Boolean);
+  var zones={};v.forEach(function(u){zones[u.pk]=1});
+  $('kpis').innerHTML='<div class="kpi"><b>'+v.length+'</b><span>căn '+(S.loai==='ban'?'đang bán':'đang cho thuê')+'</span></div>'+
+    '<div class="kpi"><b>'+(ps.length?(S.loai==='ban'?num(Math.min.apply(null,ps),2)+' tỷ':num(Math.min.apply(null,ps),1)+' tr'):'—')+'</b><span>'+(S.loai==='ban'?'giá bán từ':'giá thuê từ /tháng')+'</span></div>'+
+    '<div class="kpi"><b>'+(ts.length?Math.round(Math.min.apply(null,ts))+'–'+Math.round(Math.max.apply(null,ts))+' m²':'—')+'</b><span>diện tích thông thủy</span></div>'+
+    '<div class="kpi"><b>'+Object.keys(zones).length+'</b><span>phân khu</span></div>';
+}
+function renderUnitsSelect(){
+  var cur=$('bUnit').value;
+  $('bUnit').innerHTML='<option value="">Chưa chọn, cần tư vấn</option>'+U.map(function(u){return '<option value="'+esc(u.k)+'"'+(u.k===cur?' selected':'')+'>'+esc((u.loai==='ban'?'Mua · ':'Thuê · ')+u.ma+' – '+u.pk+' – '+priceTxt(u))+'</option>'}).join('');
+}
+function renderAll(){renderFilters();renderGrid();renderCmp();renderFin();renderSteps();renderKpis()}
+
+document.addEventListener('click',function(e){
+  var t=e.target.closest('button,a');if(!t)return;var d=t.dataset;
+  if(d.loai){S.loai=d.loai;S.pk='';S.pn='';S.q='';S.full=false;if(S.sort==='don-gia')S.sort='goi-y';F.u='';renderAll();return}
+  if(d.q){S.q=S.q===d.q?'':d.q;renderFilters();renderGrid();return}
+  if(d.full){S.full=!S.full;renderFilters();renderGrid();return}
+  if(d.qpn){S.pn=S.pn===d.qpn?'':d.qpn;renderFilters();renderGrid();return}
+  if(d.day!=null){$('bDate').value=d.day;renderDays();return}
+  if(t.tagName==='A'&&/^#can-/.test(t.getAttribute('href')||'')){var tg=document.querySelector(t.getAttribute('href'));if(!tg){S.pk='';S.pn='';S.q='';S.full=false;renderFilters();renderGrid();tg=document.querySelector(t.getAttribute('href'))}if(tg){e.preventDefault();tg.scrollIntoView({block:'start'});tg.style.outline='2px solid var(--gold)';setTimeout(function(){tg.style.outline=''},1800)}return}
+  if(d.pk!=null){S.pk=d.pk;renderGrid();renderFilters();return}
+  if(d.lb){openLb(d.lb,+d.i);return}
+  if(d.cmp){var i=S.cmp.indexOf(d.cmp);if(i>=0)S.cmp.splice(i,1);else{if(S.cmp.length>=4){toast('Tối đa 4 căn, bỏ bớt một căn trước');return}S.cmp.push(d.cmp)}renderGrid();renderCmp();return}
+  if(d.clear){S.cmp=[];renderGrid();renderCmp();return}
+  if(d.book){$('bUnit').value=d.book;$('dat-lich').scrollIntoView();setTimeout(function(){$('bName').focus({preventScroll:true})},400);return}
+  if(d.copy){copy(d.copy);return}
+  if(t.id==='copyMsg'){copy($('msgText').textContent);return}
+});
+document.addEventListener('change',function(e){
+  var id=e.target.id;
+  if(id==='fPn'){S.pn=e.target.value;renderGrid()}
+  else if(id==='fSort'){S.sort=e.target.value;renderGrid()}
+  else if(id==='finU'){F.u=e.target.value;renderFin()}
+});
+document.addEventListener('input',function(e){
+  var id=e.target.id;
+  if(id==='finTy'||id==='finNam'||id==='finLs'){F[{finTy:'ty',finNam:'nam',finLs:'ls'}[id]]=+e.target.value;var a=document.activeElement&&document.activeElement.id;renderFin();if(a&&$(a))$(a).focus()}
+});
+$('book').addEventListener('submit',function(e){
+  e.preventDefault();
+  var u=U.find(function(x){return x.k===$('bUnit').value});
+  var dt=$('bDate').value?$('bDate').value.split('-').reverse().join('/'):'';
+  var txt='Chào chị Minh Trâm, em là '+$('bName').value.trim()+' ('+$('bPhone').value.trim()+').\n'+
+    (u?'Em muốn xem căn '+u.ma+' – '+u.pk+' – '+u.loaiCan+', '+priceTxt(u)+'.\n':'Em cần tư vấn chọn căn phù hợp.\n')+
+    'Thời gian: '+(dt?dt+', ':'')+$('bSlot').value+'.'+($('bNote').value.trim()?'\nGhi chú: '+$('bNote').value.trim():'');
+  $('msgText').textContent=txt;$('msg').hidden=false;
+});
+
+var lb=$('lb');
+function showLb(){var u=LB.u,n=u.anh.length;LB.i=(LB.i+n)%n;$('lbImg').src='img/'+u.anh[LB.i]+'.jpg';$('lbImg').alt='Căn '+name(u)+', ảnh '+(LB.i+1);$('lbCap').textContent=u.ma+' · '+(LB.i+1)+'/'+n}
+function openLb(k,i){LB.u=U.find(function(u){return u.k===k});if(!LB.u||!LB.u.anh.length)return;LB.i=i;showLb();lb.hidden=false;lb.querySelector('.x').focus()}
+lb.querySelector('.x').onclick=function(){lb.hidden=true};
+lb.querySelector('.pv').onclick=function(){LB.i--;showLb()};
+lb.querySelector('.nx').onclick=function(){LB.i++;showLb()};
+lb.addEventListener('click',function(e){if(e.target===lb)lb.hidden=true});
+var tx=null;lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',function(e){if(tx==null)return;var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40){LB.i+=dx<0?1:-1;showLb()}tx=null});
+document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')lb.hidden=true;if(e.key==='ArrowLeft'){LB.i--;showLb()}if(e.key==='ArrowRight'){LB.i++;showLb()}});
+
+function renderDays(){
+  var W=['CN','T2','T3','T4','T5','T6','T7'],h='',cur=$('bDate').value,base=new Date();base.setHours(0,0,0,0);
+  for(var i=0;i<14;i++){var dd=new Date(base.getTime()+i*864e5),iso=dd.getFullYear()+'-'+String(dd.getMonth()+1).padStart(2,'0')+'-'+String(dd.getDate()).padStart(2,'0');
+    h+='<button type="button" data-day="'+iso+'" aria-pressed="'+(cur===iso)+'"><small>'+(i===0?'Hôm nay':i===1?'Mai':W[dd.getDay()])+'</small><b>'+dd.getDate()+'</b><small>th '+(dd.getMonth()+1)+'</small></button>'}
+  $('days').innerHTML=h;
+}
+renderDays();
+renderSteps();
+fetch('data.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+  U=d.can||[];
+  var nb=U.filter(function(u){return u.loai==='ban'}).length;if(!nb)S.loai='thue';
+  renderAll();renderUnitsSelect();
+  var p=String(d.capNhat||'').split(' ')[0].split('-');
+  if(p.length===3){$('heroEyebrow').textContent='Ecopark Hưng Yên · quỹ căn cập nhật '+p[2]+'/'+p[1]+'/'+p[0];$('foot').textContent='Minh Trâm · Quỹ căn chuyển nhượng & cho thuê Ecopark. Thông tin cập nhật ngày '+p[2]+'/'+p[1]+'/'+p[0]+', giá và tình trạng có thể thay đổi theo thoả thuận với chủ nhà. Ảnh chụp thực tế tại căn.'}
+  if(location.hash&&/^#can-/.test(location.hash)){var el=document.querySelector(location.hash);if(el)el.scrollIntoView()}
+}).catch(function(){$('grid').innerHTML='<div class="empty">Chưa tải được quỹ căn. Anh chị tải lại trang sau ít phút nhé.</div>';$('kpis').innerHTML=''});
+})();
+</script>
+
+</html>
