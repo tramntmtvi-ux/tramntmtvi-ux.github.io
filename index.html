@@ -322,7 +322,7 @@ function card(u,v){
   var on=S.cmp.indexOf(u.k)>=0;
   var nd=needTr(u),need=nd?'<div class="need"><span>Cần chuẩn bị khi vào ở</span><b>'+money(nd)+'</b><span>'+(+u.thanhToan||1)+' tháng tiền thuê kỳ đầu + '+(+u.coc||0)+' tháng cọc · em xác nhận lại trước khi ký</span></div>':'';
   var sm=similar(u),simH=sm.length?'<div class="sim">Căn tương tự:'+sm.map(function(x){return '<a href="#can-'+esc(x.k)+'">'+esc(x.toa+(x.muc?' tầng '+x.muc:'')+' · '+(x.tt?num(x.tt,0)+' m² · ':'')+priceTxt(x))+'</a>'}).join('')+'</div>':'';
-  return '<article class="card" id="can-'+esc(u.k)+'">'+ph+th+'<div class="cb"><div class="code">Mã căn '+esc(u.ma)+' · tòa '+esc(u.toa)+(u.muc?' · tầng '+esc(u.muc):'')+'</div>'+
+  return '<article class="card" id="can-'+esc(u.k)+'">'+ph+th+'<div class="cb"><div class="code">Mã tin '+esc(u.ma)+' · tòa '+esc(u.toa)+(u.muc?' · tầng '+esc(u.muc):'')+'</div>'+
     '<div class="cname">'+esc(u.loaiCan)+' · '+num(u.tt)+' m²</div>'+
     '<div class="price"><b>'+priceTxt(u)+'</b><span>'+esc(sub)+'</span></div>'+
     '<dl class="spec"><div><dt>Thông thủy</dt><dd>'+num(u.tt)+' m²</dd></div><div><dt>Tim tường</dt><dd>'+(u.tw?num(u.tw)+' m²':'—')+'</dd></div><div><dt>Hướng BC</dt><dd>'+esc(u.huong||'—')+'</dd></div><div><dt>View</dt><dd>'+esc(u.view||'—')+'</dd></div><div><dt>Nội thất</dt><dd>'+esc(u.noiThat||'—')+'</dd></div><div><dt>'+(u.loai==='ban'?'Pháp lý':'Cọc')+'</dt><dd>'+esc(u.loai==='ban'?(u.phapLy||'—'):(u.coc?u.coc+' tháng':'—'))+'</dd></div></dl>'+
